@@ -18,9 +18,9 @@ Every January, model teams update attribution lists for the new Performance Year
 
 Requests to `/Group/all` and `/Patient` endpoints are disabled while we wait for updated attribution. Though 2027 data will be unavailable, users are still able to request runout data for enrollees attributed to their organization in PY 2026:
 
-* Use the `runout` identifier with the `/Group` endpoint.
-* Claims with a service date in 2027 will be excluded. Data returned will have a service date no later than December 31, 2026.
-* Use the [_since parameter]({{ '/api-documentation/filter-claims-data#the-_since-parameter' | relative_url }}) with the `runout` identifier to return data updated since your last runout request.
+- Use the `runout` identifier with the `/Group` endpoint.
+- Claims with a service date in 2027 will be excluded. Data returned will have a service date no later than December 31, 2026.
+- Use the [_since parameter]({{ '/api-documentation/filter-claims-data#the-_since-parameter' | relative_url }}) with the `runout` identifier to return data updated since your last runout request.
 
 #### Example requests and outcomes using BCDA in January 2027
 
