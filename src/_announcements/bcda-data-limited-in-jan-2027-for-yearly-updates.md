@@ -8,7 +8,7 @@ lead_paragraph: "Requests for current or new BCDA claims data are paused in Janu
 published_date: 2026-12-02
 ---
 
-## End of year maintenance and countdown to v1/2 deprecation
+## End of year maintenance and countdown to v1/v2 deprecation
 
 ### What data will be unavailable in January 2027?
 
@@ -36,7 +36,7 @@ Requests to `/Group/all` and `/Patient` endpoints are disabled while we wait for
   - Content-Location header sent with the job location
   - Content-Location: `/api/v3/jobs/{job_id}`
 
-Review more [v3 runout examples]({{ '/api-documentation/filter-claims-data#the-runout-identifier' | relative_url }}) (or [v2 equivalents]({{ '/v2/api-documentation/filter-claims-data#the-runout-identifier' | relative_url }}))
+Review more [v3 runout examples]({{ '/api-documentation/filter-claims-data#the-runout-identifier' | relative_url }}) (or [v2 equivalents]({{ '/v2/api-documentation/filter-claims-data#the-runout-identifier' | relative_url }})).
 
 ### How will users know when data is available again?
 
