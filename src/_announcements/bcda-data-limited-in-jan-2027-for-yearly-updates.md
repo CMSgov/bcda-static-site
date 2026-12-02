@@ -14,9 +14,9 @@ published_date: 2026-12-02
 
 Every January, model teams update attribution lists for the new Performance Year (PY), resulting in limited BCDA data availability. During this time, users won’t be able to receive 2027 claims data from the API. Normal functionality will be restored on a per-model basis as we receive updated attribution. This typically takes one month.
 
-### How can users request PY 2026 runout data?
+### How can users request PY2026 runout data?
 
-Requests to `/Group/all` and `/Patient` endpoints are disabled while we wait for updated attribution. Though 2027 data will be unavailable, users are still able to request runout data for enrollees attributed to their organization in PY 2026:
+Requests to `/Group/all` and `/Patient` endpoints are disabled while we wait for updated attribution. Though 2027 data will be unavailable, users are still able to request runout data for enrollees attributed to their organization in PY2026:
 
 - Use the `runout` identifier with the `/Group` endpoint.
 - Claims with a service date in 2027 will be excluded. Data returned will have a service date no later than December 31, 2026.
@@ -48,4 +48,4 @@ As [announced previously]({{ '/about/introducing-v3' | relative_url }}), BCDA v1
 
 ### Need help?
 
-Keep an eye on the [BCDA Google Group](https://groups.google.com/g/bc-api) for updates about PY27 data availability or to ask questions of our team. You can also reach us by email at [bcapi@cms.hhs.gov](mailto:bcapi@cms.hhs.gov).
+Keep an eye on the [BCDA Google Group](https://groups.google.com/g/bc-api) for updates about PY2027 data availability or to ask questions of our team. You can also reach us by email at [bcapi@cms.hhs.gov](mailto:bcapi@cms.hhs.gov).
