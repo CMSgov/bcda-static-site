@@ -24,12 +24,12 @@ Requests to `/Group/all` and `/Patient` endpoints are disabled while we wait for
 
 #### Example requests and outcomes using BCDA in January 2027
 
-**Incorrect:** Request from `/Group` endpoint using the `all` identifier
+**Incorrect:** Request to `/Group` endpoint using the `all` identifier
 
 - Request: `GET /api/v3/Group/all/$export`
 - Response: `404 Not Found` and an OperationOutcome error
 
-**Correct:** To `/Group` endpoint using the `runout` identifier
+**Correct:** Request to `/Group` endpoint using the `runout` identifier
 
 - Request: `GET /api/v3/Group/runout/$export`
 - Response: `202 Accepted`
