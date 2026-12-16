@@ -19,6 +19,7 @@ BCDA supports organizations (entities) participating in the following CMS [alter
 - [GUIDE (Guiding an Improved Dementia Experience)](https://www.cms.gov/priorities/innovation/innovation-models/guide){:target="_blank" rel="noopener"}
 - [IOTA (Increasing Organ Transplant Access)](https://www.cms.gov/priorities/innovation/innovation-models/iota){:target="_blank" rel="noopener"}
 - [KCC (Kidney Care Choices)](https://www.cms.gov/priorities/innovation/innovation-models/kidney-care-choices-kcc-model){:target="_blank" rel="noopener"}
+- [LEAD (Long-term Enhanced ACO Design)](https://www.cms.gov/priorities/innovation/innovation-models/lead){:target="_blank" rel="noopener"}
 - [SSP (Shared Savings Program)](https://www.cms.gov/medicare/payment/fee-for-service-providers/shared-savings-program-ssp-acos){:target="_blank" rel="noopener"}
 
 ### When do terminated and discontinued model entities lose API access?
